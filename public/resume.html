@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gautam - Resume</title>
+    <style>
+        body {
+            font-family: Arial, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: white;
+            color: #333;
+            font-size: 12px;
+        }
+        
+        @media print {
+            body {
+                font-size: 11px;
+                line-height: 1.3;
+            }
+            .skill-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #3b82f6;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .name {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #1f2937;
+            margin-bottom: 10px;
+        }
+        .title {
+            font-size: 1.2em;
+            color: #6b7280;
+            margin-bottom: 10px;
+        }
+        .contact {
+            color: #374151;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .section-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #1f2937;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .skill-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+        .skill-item {
+            background: #f3f4f6;
+            padding: 8px 12px;
+            border-radius: 5px;
+            border-left: 3px solid #3b82f6;
+        }
+        .experience-item, .education-item {
+            margin-bottom: 20px;
+        }
+        .job-title {
+            font-weight: bold;
+            color: #1f2937;
+        }
+        .company {
+            color: #3b82f6;
+            font-weight: 500;
+        }
+        .date {
+            color: #6b7280;
+            font-style: italic;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="name">GAUTAM PORIYA</div>
+        <div class="title">Full Stack Developer</div>
+        <div class="contact">
+            📧 gautamporiya163@gmail.com | 📱 9724068464 | 🎂 05 April 2005<br>
+            📍 Surat, Gujarat, India<br>
+            🔗 <a href="https://www.linkedin.com/in/gautam-poriya-48756825a/" target="_blank">LinkedIn</a> | 
+            💻 <a href="https://github.com/Gautam-Poriya" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Professional Summary</div>
+        <p>
+            Passionate full-stack developer with expertise in modern web technologies and MERN stack development. 
+            Experienced in building scalable applications with React.js, Node.js, Express.js, and various databases. 
+            Skilled in creating responsive UIs, managing state with Redux/Context API, and implementing robust backend APIs.
+        </p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Technical Skills</div>
+        <div class="skill-grid">
+            <div class="skill-item">React.js</div>
+            <div class="skill-item">Node.js</div>
+            <div class="skill-item">Express.js</div>
+            <div class="skill-item">PostgreSQL</div>
+            <div class="skill-item">Prisma</div>
+            <div class="skill-item">MongoDB</div>
+            <div class="skill-item">MySQL</div>
+            <div class="skill-item">JavaScript</div>
+            <div class="skill-item">HTML/CSS</div>
+            <div class="skill-item">Tailwind CSS</div>
+            <div class="skill-item">Redux.js</div>
+            <div class="skill-item">C/C++</div>
+            <div class="skill-item">Git/GitHub</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Work Experience</div>
+        
+        <div class="experience-item">
+            <div class="job-title">MERN Stack Intern</div>
+            <div class="company">Bytez Tech</div>
+            <div class="date">01 Jan 2025 – 05 Feb 2025</div>
+            <ul>
+                <li>Worked on full-stack development using MongoDB, Express.js, React.js, and Node.js</li>
+                <li>Built features like CRUD operations, API integration, and user authentication</li>
+                <li>Created a data scraping API using Django and Django REST Framework to extract and serve structured web data</li>
+                <li>Gained hands-on experience in building responsive UIs and managing state with Redux/Context API</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        <div class="education-item">
+            <div class="job-title">Computer Science Fundamentals</div>
+            <div class="company">Core Subjects: Operating Systems (OS), Object-Oriented Programming (OOP), Computer Networks, Database Management System (DBMS)</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Projects</div>
+        
+        <div class="experience-item">
+            <div class="job-title">PDF PARSING AND CONVERSION TOOL</div>
+            <div class="company">Tech Stack: React.js, Node.js, Express.js, PostgreSQL, Prisma</div>
+            <ul>
+                <li>Developed a full-stack app to upload and parse PDFs into formats like text, images, XLSX, JSON, structured data, and layout views</li>
+                <li>Integrated parsing mode options (Fast, Accurate, Premium) and enabled preview/download of results</li>
+                <li>Built backend APIs to handle PDF processing via external services</li>
+                <li>Stored file metadata (name, UUID, timestamp) in a database for tracking</li>
+                <li>Delivered a responsive UI with real-time feedback for a smooth user experience</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="job-title">SMART PARKING MANAGEMENT SYSTEM</div>
+            <div class="company">Tech Stack: MERN Stack (MongoDB, Express.js, React, Node.js)</div>
+            <ul>
+                <li>Developed a comprehensive Smart Parking Management System using the MERN stack</li>
+                <li>This project aimed to streamline the parking experience by providing real-time information on parking space availability, reservations, and navigation within parking lots</li>
+                <li>Integrated GPS-based navigation to guide users to their reserved parking location within the lot</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Languages</div>
+        <div class="skill-grid">
+            <div class="skill-item">English</div>
+            <div class="skill-item">Hindi</div>
+            <div class="skill-item">Gujarati</div>
+        </div>
+    </div>
+</body>
+</html>
